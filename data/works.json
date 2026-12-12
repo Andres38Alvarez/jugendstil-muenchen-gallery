@@ -1,0 +1,215 @@
+{
+  "title": "Jugendstil München · Virtuelle Galerie",
+  "licenses": {
+    "PDM": { "label": "Public Domain Mark 1.0", "url": "https://creativecommons.org/publicdomain/mark/1.0/" },
+    "CC0": { "label": "CC0 1.0", "url": "https://creativecommons.org/publicdomain/zero/1.0/" },
+    "CCBY2": { "label": "CC BY 2.0", "url": "https://creativecommons.org/licenses/by/2.0/" },
+    "CCBYSA4": { "label": "CC BY-SA 4.0", "url": "https://creativecommons.org/licenses/by-sa/4.0/" }
+  },
+  "rooms": [
+    { "id": "jugend", "wall": "north", "title": "»Jugend« 1896–1897", "text": "Die Münchner Wochenschrift »Jugend« (Georg Hirth, ab 1896) gab dem deutschen Art Nouveau seinen Namen. Jede Nummer erhielt ein eigenes Titelblatt – eine wöchentliche Ausstellung auf Papier." },
+    { "id": "stuck", "wall": "east", "title": "Franz von Stuck", "text": "Der »Malerfürst« der Münchner Secession: Symbolismus, Mythologie und ein Gesamtkunstwerk – seine Villa in Bogenhausen." },
+    { "id": "plakat", "wall": "south", "title": "Plakat: Kunst auf der Straße", "text": "Von Heines »Simplicissimus«-Teufel (1896) zu Hohlweins flächigen Plakaten: München als Zentrum der modernen Gebrauchsgrafik." },
+    { "id": "natur", "wall": "west", "title": "Natur und Ornament", "text": "Otto Eckmann übersetzte Schwäne, Reiher und Wasser in Linie und Fläche – vom Holzschnitt bis zum Bildteppich." },
+    { "id": "stadt", "wall": "west", "title": "Jugendstil in der Stadt", "text": "Ein Blick nach draußen: Carl Hocheders Müller'sches Volksbad an der Isar (1897–1901)." }
+  ],
+  "works": [
+    {
+      "id": "erler-jugend-1896-01", "room": "jugend",
+      "title": "Titelblatt »Jugend«, Nr. 1/2", "title_en": "Cover of »Jugend«, no. 1/2",
+      "artist": "Fritz Erler", "life": "1868–1940", "date": "1896",
+      "medium": "Farbdruck, Zeitschriftentitel", "medium_en": "Colour print, magazine cover",
+      "holder": "Universitätsbibliothek Heidelberg (Digitalisat)",
+      "source_url": "https://doi.org/10.11588/diglit.3187",
+      "file_page": "https://commons.wikimedia.org/wiki/File:Fritz_Erler_-_Jugend_Nr._1_und_2,_1896.jpg",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/Fritz_Erler_-_Jugend_Nr._1_und_2%2C_1896.jpg/1920px-Fritz_Erler_-_Jugend_Nr._1_und_2%2C_1896.jpg",
+      "license": "PDM",
+      "note": "Erste Nummer der Zeitschrift."
+    },
+    {
+      "id": "zumbusch-jugend-1896-12", "room": "jugend",
+      "title": "Titelblatt »Jugend«, Nr. 12", "title_en": "Cover of »Jugend«, no. 12",
+      "artist": "Ludwig von Zumbusch", "life": "1861–1927", "date": "1896",
+      "medium": "Farbdruck, Zeitschriftentitel", "medium_en": "Colour print, magazine cover",
+      "holder": "Ketterer Kunst, München (Auktionsfoto, 2017)",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Titelblatt_der_Zeitschrift_Jugend_1896,_Nr._12_von_Ludwig_von_Zumbusch.jpg",
+      "file_page": "https://commons.wikimedia.org/wiki/File:Titelblatt_der_Zeitschrift_Jugend_1896,_Nr._12_von_Ludwig_von_Zumbusch.jpg",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d0/Titelblatt_der_Zeitschrift_Jugend_1896%2C_Nr._12_von_Ludwig_von_Zumbusch.jpg/1920px-Titelblatt_der_Zeitschrift_Jugend_1896%2C_Nr._12_von_Ludwig_von_Zumbusch.jpg",
+      "license": "PDM"
+    },
+    {
+      "id": "eckmann-jugend-1896-14", "room": "jugend",
+      "title": "Titelblatt »Jugend«, Nr. 14", "title_en": "Cover of »Jugend«, no. 14",
+      "artist": "Otto Eckmann", "life": "1865–1902", "date": "4. April 1896",
+      "medium": "Farbdruck, Zeitschriftentitel", "medium_en": "Colour print, magazine cover",
+      "holder": "Kansallisarkisto (Finnisches Nationalarchiv)",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Otto_Eckmann_-_Jugend_Nr._14,_1896.jpg",
+      "file_page": "https://commons.wikimedia.org/wiki/File:Otto_Eckmann_-_Jugend_Nr._14,_1896.jpg",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/2/20/Otto_Eckmann_-_Jugend_Nr._14%2C_1896.jpg",
+      "license": "PDM"
+    },
+    {
+      "id": "auchentaller-jugend-1896-25", "room": "jugend",
+      "title": "Titelblatt »Jugend«, Nr. 25", "title_en": "Cover of »Jugend«, no. 25",
+      "artist": "Josef Maria Auchentaller", "life": "1865–1949", "date": "20. Juni 1896",
+      "medium": "Farbdruck, Zeitschriftentitel", "medium_en": "Colour print, magazine cover",
+      "holder": "Universitätsbibliothek Heidelberg (Digitalisat)",
+      "source_url": "https://doi.org/10.11588/diglit.3187",
+      "file_page": "https://commons.wikimedia.org/wiki/File:Josef_Maria_Auchentaller_-_Jugend_Nr._25,_1896.jpg",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/Josef_Maria_Auchentaller_-_Jugend_Nr._25%2C_1896.jpg/1920px-Josef_Maria_Auchentaller_-_Jugend_Nr._25%2C_1896.jpg",
+      "license": "PDM"
+    },
+    {
+      "id": "christiansen-jugend-1897-14", "room": "jugend",
+      "title": "Titelblatt »Jugend«, Nr. 14", "title_en": "Cover of »Jugend«, no. 14",
+      "artist": "Hans Christiansen", "life": "1866–1945", "date": "3. April 1897",
+      "medium": "Farbdruck, Zeitschriftentitel", "medium_en": "Colour print, magazine cover",
+      "holder": "Bibliothèque des Musées, Strasbourg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Jugend_n%C2%B0_14_Couverture_de_Christiansen_bdms_mb.jpg",
+      "file_page": "https://commons.wikimedia.org/wiki/File:Jugend_n%C2%B0_14_Couverture_de_Christiansen_bdms_mb.jpg",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bc/Jugend_n%C2%B0_14_Couverture_de_Christiansen_bdms_mb.jpg/1920px-Jugend_n%C2%B0_14_Couverture_de_Christiansen_bdms_mb.jpg",
+      "license": "PDM"
+    },
+    {
+      "id": "stuck-lenbach", "room": "stuck",
+      "title": "Bildnis Franz von Lenbach", "title_en": "Portrait of Franz von Lenbach",
+      "artist": "Franz von Stuck", "life": "1863–1928", "date": "1896 (erschienen 9. Januar 1897)",
+      "medium": "Zeichnung, gedruckt in »Jugend« 2 (1897), Nr. 2", "medium_en": "Drawing, printed in »Jugend« 2 (1897), no. 2",
+      "holder": "Universitätsbibliothek Heidelberg (Digitalisat)",
+      "source_url": "https://digi.ub.uni-heidelberg.de/diglit/jugend1897_1",
+      "file_page": "https://commons.wikimedia.org/wiki/File:Franz_von_Stuck_-_Portrait_Franz_von_Lenbach,_1896.jpg",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2a/Franz_von_Stuck_-_Portrait_Franz_von_Lenbach%2C_1896.jpg/1920px-Franz_von_Stuck_-_Portrait_Franz_von_Lenbach%2C_1896.jpg",
+      "license": "PDM",
+      "note": "Stuck porträtiert den anderen Münchner »Malerfürsten«."
+    },
+    {
+      "id": "stuck-amazone", "room": "stuck", "kind": "sculpture",
+      "title": "Reitende Amazone", "title_en": "Mounted Amazon",
+      "artist": "Franz von Stuck (1863–1928); Foto: Uli E.", "life": "", "date": "Bronze · Foto 2016",
+      "medium": "Bronze (Fotografie)", "medium_en": "Bronze (photograph)",
+      "holder": "Foto via Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Stuck_Amazone_01.jpg",
+      "file_page": "https://commons.wikimedia.org/wiki/File:Stuck_Amazone_01.jpg",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/03/Stuck_Amazone_01.jpg/1920px-Stuck_Amazone_01.jpg",
+      "license": "PDM",
+      "note": "Fotografie einer Skulptur; im Raum als Bild auf einer Stele gezeigt. Das Foto hat der Fotograf gemeinfrei gestellt."
+    },
+    {
+      "id": "stuck-jugend-1898-03", "room": "stuck",
+      "title": "Titelblatt »Jugend«, Nr. 3", "title_en": "Cover of »Jugend«, no. 3",
+      "artist": "Franz von Stuck", "life": "1863–1928", "date": "15. Januar 1898",
+      "medium": "Farbdruck, Zeitschriftentitel", "medium_en": "Colour print, magazine cover",
+      "holder": "Universitätsbibliothek Heidelberg (Digitalisat)",
+      "source_url": "https://digi.ub.uni-heidelberg.de/diglit/jugend1898_1",
+      "file_page": "https://commons.wikimedia.org/wiki/File:Franz_von_Stuck_-_Jugend_Nr._03,_1898.jpg",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/Franz_von_Stuck_-_Jugend_Nr._03%2C_1898.jpg/1920px-Franz_von_Stuck_-_Jugend_Nr._03%2C_1898.jpg",
+      "license": "PDM"
+    },
+    {
+      "id": "stuck-liegende-frau", "room": "stuck",
+      "title": "Liegende nackte Frau", "title_en": "Nude Woman Lying on the Ground",
+      "artist": "Franz von Stuck", "life": "1863–1928", "date": "1896",
+      "medium": "Grafit, weiß gehöht (Gouache), auf blaugrauem Bütten; 35,9 × 25,9 cm", "medium_en": "Graphite heightened with white gouache on bluish-grey laid paper",
+      "holder": "National Gallery of Art, Washington, Inv. 2007.111.166 (Wolfgang Ratjen Collection)",
+      "source_url": "https://www.nga.gov/artworks/139258-nude-woman-lying-ground",
+      "file_page": "https://commons.wikimedia.org/wiki/File:Franz_von_Stuck,_Nude_Woman_Lying_on_the_Ground,_1896,_NGA_139258.jpg",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/Franz_von_Stuck%2C_Nude_Woman_Lying_on_the_Ground%2C_1896%2C_NGA_139258.jpg/1920px-Franz_von_Stuck%2C_Nude_Woman_Lying_on_the_Ground%2C_1896%2C_NGA_139258.jpg",
+      "license": "CC0",
+      "note": "Rückseitig bezeichnet als Studie zum »Bösen Gewissen«."
+    },
+    {
+      "id": "villa-stuck-musikraum", "room": "stuck",
+      "title": "Villa Stuck, Musikraum", "title_en": "Villa Stuck, music room",
+      "artist": "Franz von Stuck (1863–1928), Entwurf; Foto: Mateus2019", "life": "", "date": "Villa 1897–98 · Foto 2020",
+      "medium": "Fotografie (Innenraum, Prinzregentenstraße 60, München)", "medium_en": "Photograph (interior, Munich)",
+      "holder": "Museum Villa Stuck, München · Foto via Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:GER_%E2%80%94_BY_%E2%80%93_Oberbayern_%E2%80%94_M%C3%BCnchen_%E2%80%94_Prinzregentenstra%C3%9Fe_60_(Villa_Stuck_EG,_Musikraum)_2020.jpg",
+      "file_page": "https://commons.wikimedia.org/wiki/File:GER_%E2%80%94_BY_%E2%80%93_Oberbayern_%E2%80%94_M%C3%BCnchen_%E2%80%94_Prinzregentenstra%C3%9Fe_60_(Villa_Stuck_EG,_Musikraum)_2020.jpg",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/19/GER_%E2%80%94_BY_%E2%80%93_Oberbayern_%E2%80%94_M%C3%BCnchen_%E2%80%94_Prinzregentenstra%C3%9Fe_60_%28Villa_Stuck_EG%2C_Musikraum%29_2020.jpg/1920px-GER_%E2%80%94_BY_%E2%80%93_Oberbayern_%E2%80%94_M%C3%BCnchen_%E2%80%94_Prinzregentenstra%C3%9Fe_60_%28Villa_Stuck_EG%2C_Musikraum%29_2020.jpg",
+      "license": "CCBYSA4",
+      "note": "Musikraum mit Tierkreis-Decke – Stucks Villa als Gesamtkunstwerk."
+    },
+    {
+      "id": "heine-simplicissimus", "room": "plakat",
+      "title": "Plakat »Simplicissimus«", "title_en": "»Simplicissimus« poster",
+      "artist": "Thomas Theodor Heine", "life": "1867–1948", "date": "1896",
+      "medium": "Farblithografie", "medium_en": "Colour lithograph",
+      "holder": "Deutsche Nationalbibliothek (Pressebild)",
+      "source_url": "https://commons.wikimedia.org/wiki/File:1896_Thomas_Theodor_Heine_Plakat_SimplicissimusTeufel_tanzt_mit_hoher_Kunst.jpg",
+      "file_page": "https://commons.wikimedia.org/wiki/File:1896_Thomas_Theodor_Heine_Plakat_SimplicissimusTeufel_tanzt_mit_hoher_Kunst.jpg",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/31/1896_Thomas_Theodor_Heine_Plakat_SimplicissimusTeufel_tanzt_mit_hoher_Kunst.jpg",
+      "license": "PDM",
+      "note": "Werbeplakat für die Münchner Satirezeitschrift (Albert Langen Verlag)."
+    },
+    {
+      "id": "hohlwein-campagnereiter", "room": "plakat",
+      "title": "Bayrische Campagnereiter-Gesellschaft München", "title_en": "Bavarian Campaign Riders' Society, Munich",
+      "artist": "Ludwig Hohlwein", "life": "1874–1949", "date": "1909",
+      "medium": "Plakat (Abbildung in »Deutsche Kunst und Dekoration«, Bd. 25)", "medium_en": "Poster (reproduced in »Deutsche Kunst und Dekoration«, vol. 25)",
+      "holder": "Deutsche Kunst und Dekoration 25 (1909/10)",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Ludwig_Hohlwein_-_Bayrische_Campagnereiter-Gesellschaft_M%C3%BCnchen,_1909.jpg",
+      "file_page": "https://commons.wikimedia.org/wiki/File:Ludwig_Hohlwein_-_Bayrische_Campagnereiter-Gesellschaft_M%C3%BCnchen,_1909.jpg",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/a/ae/Ludwig_Hohlwein_-_Bayrische_Campagnereiter-Gesellschaft_M%C3%BCnchen%2C_1909.jpg",
+      "license": "PDM"
+    },
+    {
+      "id": "hohlwein-strauss-woche", "room": "plakat",
+      "title": "Richard Strauss-Woche, München", "title_en": "Richard Strauss Week, Munich",
+      "artist": "Ludwig Hohlwein", "life": "1874–1949", "date": "1910",
+      "medium": "Farblithografie", "medium_en": "Colour lithograph",
+      "holder": "Library of Congress, Prints and Photographs Division (cph.3g12543)",
+      "source_url": "https://hdl.loc.gov/loc.pnp/cph.3g12543",
+      "file_page": "https://commons.wikimedia.org/wiki/File:Flickr_-_%E2%80%A6trialsanderrors_-_Richard_Strauss-Woche,_festival_poster,_1910.jpg",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8b/Flickr_-_%E2%80%A6trialsanderrors_-_Richard_Strauss-Woche%2C_festival_poster%2C_1910.jpg/1920px-Flickr_-_%E2%80%A6trialsanderrors_-_Richard_Strauss-Woche%2C_festival_poster%2C_1910.jpg",
+      "license": "PDM",
+      "note": "Festwoche 23.–28. Juni 1910."
+    },
+    {
+      "id": "hohlwein-zoo", "room": "plakat",
+      "title": "Zoologischer Garten München", "title_en": "Munich Zoological Garden",
+      "artist": "Ludwig Hohlwein", "life": "1874–1949", "date": "1912",
+      "medium": "Plakat, Druck G. Schuh & Cie., München", "medium_en": "Poster, printed by G. Schuh & Cie., Munich",
+      "holder": "Kunsthandel (Foto via 1stdibs)",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Ludwig_Hohlwein_-_Zoologischer_Garten_M%C3%BCnchen,_1912.jpg",
+      "file_page": "https://commons.wikimedia.org/wiki/File:Ludwig_Hohlwein_-_Zoologischer_Garten_M%C3%BCnchen,_1912.jpg",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d3/Ludwig_Hohlwein_-_Zoologischer_Garten_M%C3%BCnchen%2C_1912.jpg/1920px-Ludwig_Hohlwein_-_Zoologischer_Garten_M%C3%BCnchen%2C_1912.jpg",
+      "license": "PDM",
+      "note": "Der Zoo war 1911 eröffnet worden (heute Tierpark Hellabrunn)."
+    },
+    {
+      "id": "eckmann-fuenf-schwaene", "room": "natur",
+      "title": "Fünf Schwäne (Bildteppich)", "title_en": "Five Swans (tapestry)",
+      "artist": "Otto Eckmann (1865–1902), Entwurf; Webschule Scherrebek, Ausführung", "life": "", "date": "1897",
+      "medium": "Wolle, gewirkt", "medium_en": "Wool, woven",
+      "holder": "Iparművészeti Múzeum, Budapest (über Google Arts & Culture)",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Otto_Eckmann_-_Five_Swans_-_Google_Art_Project.jpg",
+      "file_page": "https://commons.wikimedia.org/wiki/File:Otto_Eckmann_-_Five_Swans_-_Google_Art_Project.jpg",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/Otto_Eckmann_-_Five_Swans_-_Google_Art_Project.jpg/1920px-Otto_Eckmann_-_Five_Swans_-_Google_Art_Project.jpg",
+      "license": "PDM"
+    },
+    {
+      "id": "eckmann-nachtreiher", "room": "natur",
+      "title": "Nachtreiher", "title_en": "Night Herons",
+      "artist": "Otto Eckmann", "life": "1865–1902", "date": "um 1896",
+      "medium": "Farbholzschnitt (Schwarz, Grau, Zinnober) auf Japanpapier", "medium_en": "Woodcut in black, grey and vermilion on thin japan paper",
+      "holder": "Los Angeles County Museum of Art, Inv. 83.1.1353g",
+      "source_url": "https://collections.lacma.org/node/197455",
+      "file_page": "https://commons.wikimedia.org/wiki/File:Night_herons_LACMA_83.1.1353g.jpg",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Night_herons_LACMA_83.1.1353g.jpg/1920px-Night_herons_LACMA_83.1.1353g.jpg",
+      "license": "PDM",
+      "note": "Erschienen in »Pan« 2, Nr. 3 (1896)."
+    },
+    {
+      "id": "volksbad", "room": "stadt", "kind": "city",
+      "title": "Müller'sches Volksbad, Schwimmhalle", "title_en": "Müller'sches Volksbad, swimming hall",
+      "artist": "Carl Hocheder (Architekt, 1854–1917); Foto: Jorge Franganillo", "life": "", "date": "Bau 1897–1901 · Foto 2024",
+      "medium": "Fotografie (Architektur, Isar-Ufer, München)", "medium_en": "Photograph (architecture, Munich)",
+      "holder": "Jorge Franganillo, via Flickr / Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Munich_M%C3%BCller%27sches_Volksbad_(Hallenbad)_(54144256470).jpg",
+      "file_page": "https://commons.wikimedia.org/wiki/File:Munich_M%C3%BCller%27sches_Volksbad_(Hallenbad)_(54144256470).jpg",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f3/Munich_M%C3%BCller%27sches_Volksbad_%28Hallenbad%29_%2854144256470%29.jpg/1920px-Munich_M%C3%BCller%27sches_Volksbad_%28Hallenbad%29_%2854144256470%29.jpg",
+      "license": "CCBY2",
+      "note": "Jugendstil in der Stadt: das erste große Hallenbad Münchens."
+    }
+  ]
+}

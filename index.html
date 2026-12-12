@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Jugendstil München · Virtuelle Galerie</title>
+<meta name="description" content="Virtuelle 3D-Ausstellung zum Münchner Jugendstil (1896–1912) mit gemeinfreien Werken, vollständigen Quellenangaben und Lizenzen.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400..700;1,6..72,400..600&family=Public+Sans:wght@400;500;600&family=Space+Mono&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css?v=2">
+<script type="importmap">
+{ "imports": { "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.min.js" } }
+</script>
+</head>
+<body data-view="room">
+
+<header class="bar">
+  <a class="brand" href="#">Jugendstil <em>München</em></a>
+  <nav class="views" aria-label="Ansicht">
+    <button data-view="room" aria-pressed="true">3D-Raum</button>
+    <button data-view="catalog" aria-pressed="false">Katalog</button>
+    <button data-view="sources" aria-pressed="false">Quellen &amp; Rechte</button>
+  </nav>
+</header>
+
+<main>
+  <!-- 3D room -->
+  <section id="room" class="view" aria-label="Virtueller Ausstellungsraum">
+    <div id="stage" role="img" aria-label="3D-Ausstellungsraum. Werke anklicken oder die Führung unten benutzen; eine zugängliche Liste bietet der Katalog."></div>
+    <div id="loading" class="loading">
+      <div class="loading-title">Jugendstil <em>München</em></div>
+      <div class="loading-text">Werke werden gehängt … <span id="load-count">0</span></div>
+    </div>
+    <div class="hint" id="hint">Ziehen zum Umsehen · W A S D / Pfeiltasten zum Gehen · Werk anklicken für Details</div>
+    <div class="tour" aria-label="Führung">
+      <button id="prev" aria-label="Vorheriges Werk">‹</button>
+      <span id="tour-label">Führung starten</span>
+      <button id="next" aria-label="Nächstes Werk">›</button>
+    </div>
+  </section>
+
+  <!-- catalogue -->
+  <section id="catalog" class="view page" aria-label="Katalog">
+    <div class="page-head">
+      <p class="eyebrow">Katalog</p>
+      <h1>Münchner Jugendstil, 1896–1912</h1>
+      <p class="lead">Siebzehn Werke in vier Wandbereichen – von den Titelblättern der Zeitschrift »Jugend«, die der Bewegung ihren Namen gab, bis zu Ludwig Hohlweins Plakaten. Jedes Werk mit Herkunft, Lizenz und Link zur Quelle.</p>
+    </div>
+    <div id="catalog-list"></div>
+  </section>
+
+  <!-- sources & rights -->
+  <section id="sources" class="view page" aria-label="Quellen und Rechte">
+    <div class="page-head">
+      <p class="eyebrow">Quellen &amp; Rechte</p>
+      <h1>Wie die Auswahl entstanden ist</h1>
+    </div>
+    <div class="prose">
+      <h2>Auswahlkriterium: gemeinfrei in Deutschland</h2>
+      <p>In Deutschland und der EU erlischt das Urheberrecht 70 Jahre nach dem Tod der Urheberin oder des Urhebers (§ 64 UrhG). Gezeigt werden deshalb nur Werke von Künstlern, die vor 1956 gestorben sind. Fotografische Reproduktionen solcher gemeinfreier Werke begründen nach § 68 UrhG (seit 2021) kein neues Leistungsschutzrecht.</p>
+      <p>Bewusst <strong>nicht</strong> aufgenommen wurde Richard Riemerschmids Stuhl für das Musikzimmer (1898/99). Das Art Institute of Chicago gibt die Aufnahme nach US-Recht als gemeinfrei frei, Riemerschmid starb jedoch 1957 – in Deutschland ist der Entwurf bis Ende 2027 geschützt.</p>
+
+      <h2>Herkunft der Abbildungen</h2>
+      <ul>
+        <li><strong>Wikimedia Commons</strong> – Digitalisate aus Bibliotheken, Archiven und Museen (UB Heidelberg, Kansallisarkisto, Bibliothèque des Musées de Strasbourg, LACMA, Library of Congress, National Gallery of Art Washington, Iparművészeti Múzeum Budapest). Zu jedem Werk sind die Datei bei Commons und, wo bekannt, die besitzende Institution verlinkt.</li>
+        <li><strong>Architekturfotos</strong> – Müller'sches Volksbad: Jorge Franganillo, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>; Musikraum der Villa Stuck: Mateus2019, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. Beide Fotos werden unverändert gezeigt.</li>
+      </ul>
+
+      <h2>Ein Hinweis zur Zeitschrift »Jugend«</h2>
+      <p>Die Universitätsbibliothek Heidelberg kennzeichnet die digitalisierten Jahrgänge der »Jugend« als »In Copyright«, weil die Hefte auch Beiträge von Autorinnen und Autoren enthalten, die nach 1955 gestorben sind. Hier werden deshalb nur einzelne Titelblätter gezeigt, deren Gestalter (Erler, Auchentaller, Stuck, Eckmann, Zumbusch, Christiansen) seit mehr als 70 Jahren tot sind – nicht ganze Hefte.</p>
+
+      <h2>Kuratorische Anmerkung</h2>
+      <p>Ludwig Hohlwein, der hier mit Plakaten von 1909–1912 vertreten ist, gestaltete ab 1933 auch Propagandaplakate für das NS-Regime. Die Galerie zeigt sein Frühwerk als Beispiel der Münchner Gebrauchsgrafik; die spätere Rolle des Künstlers soll damit nicht ausgeblendet werden.</p>
+
+      <h2>Daten und Technik</h2>
+      <p>Alle Angaben stehen maschinenlesbar in <a href="data/works.json">data/works.json</a> (Titel, Künstler, Datierung, Technik, Institution, Quelle, Lizenz). Die Bilder werden nicht kopiert, sondern beim Betrachten direkt von Wikimedia Commons geladen. Der Raum ist mit <a href="https://threejs.org/">three.js</a> gebaut; der Katalog funktioniert auch ohne WebGL.</p>
+      <p class="muted">Projekt von <a href="https://andres38alvarez.github.io/">Andres Alvarez</a> · Digital Cultural Heritage. Angaben nach bestem Wissen; Hinweise auf Fehler sind willkommen.</p>
+    </div>
+  </section>
+</main>
+
+<!-- detail panel -->
+<aside id="info" class="info" aria-live="polite" hidden>
+  <button class="close" id="info-close" aria-label="Details schließen">×</button>
+  <div id="info-body"></div>
+</aside>
+
+<script type="module" src="app.js?v=2"></script>
+</body>
+</html>
